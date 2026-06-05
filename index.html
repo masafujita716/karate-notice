@@ -1,0 +1,1703 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
+<meta name="theme-color" content="#06C755"/>
+<meta name="description" content="日本体育大学学友会空手道部 部長通達・閲覧確認フォーム 2026"/>
+<meta property="og:title" content="【確認必須】部長通達｜日体大空手道部 2026"/>
+<meta property="og:description" content="毎月の部長通達を確認し、閲覧確認フォームを送信してください。"/>
+<meta property="og:type" content="website"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<title>日本体育大学学友会空手道部｜部長通達 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* =====================================================
+   LINE DESIGN SYSTEM 2026 — PREMIUM EDITION
+   Primary   #06C755  LINE Green
+   Dark      #00A040
+   Darker    #007830
+   Subtle    #E8F8EE
+   BG        #F2FBF5
+   Surface   #FFFFFF
+===================================================== */
+:root {
+  --ln-g0: #004D20;
+  --ln-g1: #007830;
+  --ln-g2: #00A040;
+  --ln-g3: #06C755;
+  --ln-g4: #38D473;
+  --ln-g5: #7DE2A4;
+  --ln-g6: #C1F0D3;
+  --ln-g7: #E8F8EE;
+  --ln-g8: #F2FBF5;
+
+  --ln-ink:    #111111;
+  --ln-ink2:   #333333;
+  --ln-ink3:   #555555;
+  --ln-ink4:   #888888;
+  --ln-ink5:   #AAAAAA;
+  --ln-line:   #E0E0E0;
+  --ln-line2:  #EEEEEE;
+  --ln-bg:     #F7F7F7;
+  --ln-surface:#FFFFFF;
+
+  --warn-bg: #FFFBEA; --warn-bd: #F59E0B; --warn-tx: #7C4A00; --warn-bar: #F59E0B;
+  --dng-bg:  #FFF1F2; --dng-bd:  #EF4444; --dng-tx:  #991B1B; --dng-bar:  #EF4444;
+  --ok-bg:   #F0FDF4; --ok-bd:   #06C755; --ok-tx:   #065F46; --ok-bar:   #06C755;
+  --info-bg: #EFF6FF; --info-bd: #3B82F6; --info-tx: #1E40AF; --info-bar: #3B82F6;
+
+  --r-xs: 6px; --r-sm: 10px; --r-md: 14px;
+  --r-lg: 20px; --r-xl: 28px; --r-full: 999px;
+
+  --sh-sm:    0 1px 4px rgba(0,0,0,.08);
+  --sh-md:    0 4px 16px rgba(0,0,0,.10);
+  --sh-lg:    0 8px 32px rgba(0,0,0,.12);
+  --sh-green: 0 6px 20px rgba(6,199,85,.30);
+
+  --max: 720px;
+  --transition-page: 180ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  background: var(--ln-bg);
+}
+body {
+  min-height: 100vh;
+  font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont,
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  color: var(--ln-ink);
+  line-height: 1.75;
+  background: var(--ln-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, input, select, textarea { font: inherit }
+button { border: 0; cursor: pointer }
+:focus-visible { outline: 2px solid var(--ln-g3); outline-offset: 2px }
+
+/* ── CONFETTI CANVAS ── */
+#confettiCanvas {
+  position: fixed; top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none; z-index: 999;
+}
+
+/* ── TOAST ── */
+.toast {
+  position: fixed;
+  bottom: max(28px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  max-width: min(92vw, 420px);
+  padding: 13px 22px;
+  border-radius: var(--r-full);
+  font-size: 13px; font-weight: 700;
+  text-align: center;
+  z-index: 400;
+  opacity: 0;
+  transition: transform 0.36s cubic-bezier(0.34,1.56,0.64,1), opacity 0.28s ease;
+  box-shadow: 0 8px 32px rgba(0,0,0,.18);
+  white-space: nowrap;
+  pointer-events: none;
+  letter-spacing: .01em;
+}
+.toast.toast--show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+.toast.toast--warn  { background: var(--warn-bg); color: var(--warn-tx); border: 1.5px solid var(--warn-bd) }
+.toast.toast--dng   { background: var(--dng-bg);  color: var(--dng-tx);  border: 1.5px solid var(--dng-bd) }
+.toast.toast--ok    { background: var(--ok-bg);   color: var(--ok-tx);   border: 1.5px solid var(--ok-bd) }
+
+/* ── SHELL ── */
+.shell {
+  width: min(100%, var(--max));
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--ln-surface);
+  box-shadow: var(--sh-lg);
+  overflow: hidden;
+  min-height: -webkit-fill-available;
+}
+
+/* ── PROGRESS BAR ── */
+.prog {
+  position: sticky; top: 0; z-index: 100;
+  height: 4px;
+  background: var(--ln-g6);
+}
+.prog__bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--ln-g0), var(--ln-g2), var(--ln-g3), var(--ln-g4));
+  background-size: 200% 100%;
+  transition: width .5s cubic-bezier(.4,0,.2,1);
+  border-radius: 0 2px 2px 0;
+  animation: shimmer 2.5s infinite;
+}
+@keyframes shimmer {
+  0%   { background-position: 200% 0 }
+  100% { background-position: -200% 0 }
+}
+
+/* ── HERO HEADER ── */
+.hero {
+  position: sticky; top: 4px; z-index: 90;
+  display: flex; align-items: center; gap: 12px;
+  padding: max(20px, env(safe-area-inset-top)) 20px 18px;
+  background: linear-gradient(150deg, var(--ln-g0) 0%, var(--ln-g1) 45%, var(--ln-g2) 78%, var(--ln-g3) 100%);
+  color: #fff;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,.18);
+  transition: box-shadow .3s ease;
+}
+.hero::before {
+  content: "";
+  position: absolute; right: -50px; top: -50px;
+  width: 200px; height: 200px; border-radius: 50%;
+  background: rgba(255,255,255,.05);
+  pointer-events: none;
+}
+.hero__content {
+  flex: 1; min-width: 0; position: relative; z-index: 1;
+}
+.hero__tag {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 10px; margin-bottom: 10px;
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: var(--r-full);
+  font-size: 10px; font-weight: 700;
+  letter-spacing: .10em; color: rgba(255,255,255,.95);
+}
+.hero__title {
+  font-size: clamp(19px, 4.8vw, 27px);
+  font-weight: 900; line-height: 1.2;
+  color: #fff;
+}
+.hero__title small {
+  display: block; font-size: .48em; font-weight: 500;
+  color: rgba(255,255,255,.72); letter-spacing: .08em;
+  margin-bottom: 3px;
+}
+.hero__sub {
+  margin-top: 7px; font-size: 11px;
+  color: rgba(255,255,255,.78); line-height: 1.65;
+}
+.hero__chips {
+  display: flex; flex-wrap: wrap; gap: 5px;
+  margin-top: 11px;
+}
+.chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 9px; min-height: 24px;
+  background: rgba(255,255,255,.16);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: var(--r-full);
+  font-size: 9.5px; font-weight: 700;
+  color: rgba(255,255,255,.92);
+  white-space: nowrap; letter-spacing: .04em;
+}
+
+/* ── PROGRESS RING ── */
+.prog-ring {
+  position: relative; flex-shrink: 0; z-index: 1;
+  width: 52px; height: 52px;
+}
+.prog-ring__svg {
+  width: 52px; height: 52px;
+  transform: rotate(-90deg);
+  display: block;
+}
+.prog-ring__bg {
+  fill: none;
+  stroke: rgba(255,255,255,.18);
+  stroke-width: 3.5;
+}
+.prog-ring__bar {
+  fill: none;
+  stroke: rgba(255,255,255,.9);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset .55s cubic-bezier(.4,0,.2,1);
+}
+.prog-ring__label {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9.5px; font-weight: 900;
+  color: rgba(255,255,255,.95);
+  letter-spacing: -.01em;
+  line-height: 1;
+  pointer-events: none;
+}
+@media (max-width: 340px) { .prog-ring { display: none } }
+
+/* ── STATUS BAR ── */
+.status-bar {
+  display: flex; gap: 12px; align-items: center;
+  margin: 14px 16px 0;
+  padding: 13px 15px;
+  background: var(--ln-g8);
+  border: 1px solid var(--ln-g6);
+  border-radius: var(--r-md);
+  box-shadow: var(--sh-sm);
+}
+.status-bar__dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--ln-g3);
+  flex-shrink: 0;
+  box-shadow: 0 0 0 0 rgba(6,199,85,.5);
+  animation: pulse 2.2s infinite;
+}
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(6,199,85,.55) }
+  60%  { box-shadow: 0 0 0 6px rgba(6,199,85,0) }
+  100% { box-shadow: 0 0 0 0 rgba(6,199,85,0) }
+}
+.status-bar__label {
+  font-size: 9px; font-weight: 700;
+  color: var(--ln-g2); letter-spacing: .14em; text-transform: uppercase;
+}
+.status-bar__title { font-size: 13.5px; font-weight: 700; color: var(--ln-ink); margin-top: 2px }
+.status-bar__text  { font-size: 11px; color: var(--ln-ink4); margin-top: 1px; line-height: 1.5 }
+
+/* ── MAIN ── */
+.main { padding: 18px 16px 40px }
+
+/* ── PAGE ── */
+.page { display: none }
+.page.is-active { display: block }
+
+/* ── PAGE INDICATOR DOTS (Numbered) ── */
+.pg-tracker {
+  display: flex; gap: 5px; align-items: center;
+  margin-bottom: 16px; flex-wrap: wrap;
+}
+.pg-dot {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--ln-line2);
+  color: var(--ln-ink4);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9px; font-weight: 800;
+  transition: all .3s cubic-bezier(0.34,1.56,0.64,1);
+  flex-shrink: 0;
+  line-height: 1;
+  user-select: none;
+}
+.pg-dot.done {
+  background: var(--ln-g4);
+  color: #fff;
+}
+.pg-dot.active {
+  background: var(--ln-g3);
+  color: #fff;
+  transform: scale(1.25);
+  box-shadow: 0 0 0 4px rgba(6,199,85,.22), var(--sh-sm);
+  font-weight: 900;
+}
+
+/* ── PAGE NUM ── */
+.pg-num {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 10px; font-weight: 700;
+  color: var(--ln-g2); letter-spacing: .14em; text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.pg-num::before {
+  content: ""; width: 14px; height: 2px;
+  background: var(--ln-g3); border-radius: 1px;
+}
+
+/* ── PAGE TITLE ── */
+.pg-title {
+  font-size: clamp(19px, 4.8vw, 26px);
+  font-weight: 900; color: var(--ln-ink); line-height: 1.25;
+  padding-bottom: 13px; margin-bottom: 15px;
+  border-bottom: 2px solid var(--ln-g7);
+}
+
+.lead { font-size: 13.5px; color: var(--ln-ink3); line-height: 1.8; margin-bottom: 12px }
+
+/* ── NOTICE CARDS ── */
+.notice {
+  margin: 13px 0;
+  padding: 13px 15px 13px 18px;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  font-size: 13.5px; line-height: 1.8;
+}
+.notice strong { font-weight: 700 }
+.notice--warn {
+  background: var(--warn-bg);
+  color: var(--warn-tx);
+  border-color: rgba(245,158,11,.25);
+  box-shadow: inset 4px 0 0 var(--warn-bar), var(--sh-sm);
+}
+.notice--dng {
+  background: var(--dng-bg);
+  color: var(--dng-tx);
+  border-color: rgba(239,68,68,.2);
+  box-shadow: inset 4px 0 0 var(--dng-bar), var(--sh-sm);
+}
+.notice--ok {
+  background: var(--ok-bg);
+  color: var(--ok-tx);
+  border-color: rgba(6,199,85,.2);
+  box-shadow: inset 4px 0 0 var(--ok-bar), var(--sh-sm);
+}
+.notice--info {
+  background: var(--info-bg);
+  color: var(--info-tx);
+  border-color: rgba(59,130,246,.2);
+  box-shadow: inset 4px 0 0 var(--info-bar), var(--sh-sm);
+}
+
+/* ── PAGE ENTRY ANIMATIONS ── */
+.page.is-active .notice {
+  animation: fadeSlideUp .35s ease backwards;
+}
+.page.is-active .notice:nth-of-type(1) { animation-delay: .04s }
+.page.is-active .notice:nth-of-type(2) { animation-delay: .09s }
+.page.is-active .notice:nth-of-type(3) { animation-delay: .14s }
+.page.is-active .notice:nth-of-type(4) { animation-delay: .19s }
+
+.page.is-active .blist li {
+  animation: slideInItem .35s ease backwards;
+}
+.page.is-active .blist li:nth-child(1)  { animation-delay: .06s }
+.page.is-active .blist li:nth-child(2)  { animation-delay: .11s }
+.page.is-active .blist li:nth-child(3)  { animation-delay: .16s }
+.page.is-active .blist li:nth-child(4)  { animation-delay: .21s }
+.page.is-active .blist li:nth-child(5)  { animation-delay: .26s }
+.page.is-active .blist li:nth-child(6)  { animation-delay: .31s }
+.page.is-active .blist li:nth-child(7)  { animation-delay: .36s }
+.page.is-active .blist li:nth-child(8)  { animation-delay: .41s }
+.page.is-active .blist li:nth-child(n+9){ animation-delay: .46s }
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(7px) }
+  to   { opacity: 1; transform: translateY(0) }
+}
+@keyframes slideInItem {
+  from { opacity: 0; transform: translateX(10px) }
+  to   { opacity: 1; transform: translateX(0) }
+}
+
+/* ── SECTION ── */
+.sec { margin: 13px 0; font-size: 13.5px; color: var(--ln-ink2); line-height: 1.8 }
+.sec h3 {
+  font-size: 11.5px; font-weight: 700; color: var(--ln-g1);
+  letter-spacing: .10em; text-transform: uppercase;
+  margin-bottom: 9px; padding-bottom: 6px;
+  border-bottom: 1.5px solid var(--ln-g7);
+}
+.sec p + p { margin-top: 9px }
+
+/* ── BULLET LIST ── */
+.blist { list-style: none; display: grid; gap: 7px; margin-top: 7px }
+.blist li {
+  position: relative; padding-left: 20px;
+  font-size: 13.5px; color: var(--ln-ink2); line-height: 1.72;
+}
+.blist li::before {
+  content: ""; position: absolute; left: 3px; top: .74em;
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--ln-g3);
+}
+
+/* ── PLEDGE CARD ── */
+.pledge {
+  margin: 16px 0; padding: 22px;
+  background: linear-gradient(150deg, var(--ln-g8), var(--ln-g7));
+  border: 1.5px solid var(--ln-g6);
+  border-radius: var(--r-lg);
+  text-align: center;
+  box-shadow: var(--sh-md);
+}
+.pledge__icon { font-size: 32px; display: block; margin-bottom: 10px }
+.pledge h3 { font-size: 14px; font-weight: 700; color: var(--ln-g0); margin-bottom: 10px }
+.pledge p  { font-size: 13px; color: var(--ln-ink3); line-height: 1.85 }
+
+/* ── CONFIRM CHECKBOXES ── */
+.cbox {
+  margin-top: 16px; padding: 15px 16px;
+  background: var(--ln-g8);
+  border: 1.5px dashed var(--ln-g5);
+  border-radius: var(--r-lg);
+}
+.crow { display: flex; gap: 12px; align-items: flex-start }
+.crow + .crow { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--ln-g6) }
+
+/* Custom checkbox */
+.crow input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px; height: 22px; min-width: 22px;
+  border: 2px solid var(--ln-line);
+  border-radius: 5px;
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+  transition: background .18s, border-color .18s, transform .2s cubic-bezier(0.34,1.56,0.64,1), box-shadow .18s;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.crow input[type="checkbox"]:hover {
+  border-color: var(--ln-g4);
+  box-shadow: 0 0 0 3px rgba(6,199,85,.12);
+}
+.crow input[type="checkbox"]:checked {
+  background: var(--ln-g3);
+  border-color: var(--ln-g3);
+  transform: scale(1.07);
+  box-shadow: 0 2px 8px rgba(6,199,85,.35);
+}
+.crow input[type="checkbox"]:checked::after {
+  content: '';
+  position: absolute;
+  left: 4px; top: 2px;
+  width: 9px; height: 5px;
+  border-left: 2.5px solid #fff;
+  border-bottom: 2.5px solid #fff;
+  transform: rotate(-45deg);
+  animation: checkPop .18s ease-out;
+}
+@keyframes checkPop {
+  from { transform: rotate(-45deg) scale(.5); opacity: 0 }
+  to   { transform: rotate(-45deg) scale(1); opacity: 1 }
+}
+.crow input[type="checkbox"]:focus-visible {
+  outline: 3px solid rgba(6,199,85,.4);
+  outline-offset: 2px;
+}
+.crow label {
+  flex: 1; font-size: 13.5px; font-weight: 500;
+  color: var(--ln-ink2); line-height: 1.72; cursor: pointer;
+  transition: color .15s;
+}
+.crow input[type="checkbox"]:checked + label {
+  color: var(--ln-g1);
+}
+
+/* ── BUTTONS ── */
+.actions { display: grid; gap: 9px; margin-top: 20px }
+.actions-2 { grid-template-columns: .75fr 1.25fr }
+
+.btn {
+  position: relative; overflow: hidden;
+  width: 100%; min-height: 52px; padding: 13px 18px;
+  border-radius: var(--r-sm);
+  font-weight: 700; font-size: 14px;
+  touch-action: manipulation;
+  transition: transform .12s, box-shadow .12s, opacity .12s;
+  letter-spacing: .02em;
+  -webkit-tap-highlight-color: rgba(6,199,85,.15);
+  user-select: none;
+}
+.btn:active { transform: scale(.97) }
+
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(135deg, var(--ln-g1) 0%, var(--ln-g2) 50%, var(--ln-g3) 100%);
+  box-shadow: var(--sh-green);
+}
+.btn-primary:hover { box-shadow: 0 8px 28px rgba(6,199,85,.42) }
+.btn-primary:disabled {
+  color: rgba(255,255,255,.5);
+  background: var(--ln-g6);
+  box-shadow: none; cursor: not-allowed;
+}
+.btn-secondary {
+  color: var(--ln-g1);
+  background: var(--ln-g8);
+  border: 1.5px solid var(--ln-g5);
+}
+.btn-secondary:hover { background: var(--ln-g7) }
+.btn-ghost {
+  color: var(--ln-g2);
+  background: transparent;
+  border: 1.5px solid var(--ln-g4);
+}
+
+/* Ripple */
+.ripple {
+  position: absolute; border-radius: 50%;
+  background: rgba(255,255,255,.28);
+  transform: scale(0);
+  animation: rippleOut .55s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes rippleOut {
+  to { transform: scale(4); opacity: 0 }
+}
+
+/* Shake */
+@keyframes shake {
+  0%, 100% { transform: translateX(0) }
+  20%       { transform: translateX(-7px) }
+  40%       { transform: translateX(7px) }
+  60%       { transform: translateX(-4px) }
+  80%       { transform: translateX(4px) }
+}
+.btn--shake { animation: shake .42s ease }
+
+/* ── FORM ── */
+.fgrid { display: grid; gap: 14px; margin-top: 16px }
+
+.field label,
+.field legend {
+  display: block; margin-bottom: 5px;
+  font-size: 11px; font-weight: 700;
+  color: var(--ln-ink3);
+  letter-spacing: .09em; text-transform: uppercase;
+}
+.req { color: #EF4444; margin-left: 2px }
+
+input[type="text"], select {
+  width: 100%; min-height: 50px; padding: 12px 14px;
+  border: 1.5px solid var(--ln-line);
+  border-radius: var(--r-sm);
+  background: #fff;
+  color: var(--ln-ink); font-size: 16px;
+  outline: none;
+  transition: border .15s, box-shadow .15s;
+  -webkit-appearance: auto; appearance: auto;
+}
+input[type="text"]:hover, select:hover {
+  border-color: var(--ln-g5);
+}
+input[type="text"]:focus,
+select:focus {
+  border-color: var(--ln-g3);
+  box-shadow: 0 0 0 3px rgba(6,199,85,.18);
+}
+input::placeholder { color: var(--ln-ink5) }
+.dates { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px }
+
+/* ── ADMIN ── */
+.admin {
+  margin-top: 16px; padding: 12px 14px;
+  border: 1px solid var(--ln-line);
+  border-radius: var(--r-sm);
+  background: var(--ln-bg);
+}
+.admin summary {
+  font-size: 11px; font-weight: 700;
+  color: var(--ln-g2); cursor: pointer; user-select: none;
+  letter-spacing: .06em;
+}
+.admin__body { display: grid; gap: 10px; margin-top: 11px }
+
+/* ── DONE STATE — Enhanced ── */
+.done {
+  display: none; margin-top: 20px; padding: 32px 20px;
+  border: 1.5px solid var(--ln-g5);
+  border-radius: var(--r-xl);
+  background: linear-gradient(150deg, #F0FDF4, var(--ln-g7));
+  text-align: center;
+  box-shadow: var(--sh-md);
+}
+@keyframes popIn {
+  from { transform: scale(0); opacity: 0 }
+  to   { transform: scale(1); opacity: 1 }
+}
+@keyframes glow {
+  from { box-shadow: 0 0 0 0 rgba(6,199,85,.5) }
+  to   { box-shadow: 0 0 0 28px rgba(6,199,85,0) }
+}
+.done__check {
+  width: 76px; height: 76px;
+  background: linear-gradient(135deg, var(--ln-g2), var(--ln-g3));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 18px;
+  animation: popIn .5s cubic-bezier(0.34,1.56,0.64,1), glow 1.2s .5s ease-out;
+  box-shadow: 0 8px 28px rgba(6,199,85,.4);
+}
+.done__check svg {
+  width: 38px; height: 38px;
+  fill: none; stroke: #fff;
+  stroke-width: 3.5;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.done__check-path {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: drawCheck .45s .38s ease-out forwards;
+}
+@keyframes drawCheck {
+  to { stroke-dashoffset: 0 }
+}
+.done__title {
+  font-size: 18px; font-weight: 900; color: var(--ln-g0);
+  line-height: 1.3; margin-bottom: 8px;
+  animation: fadeSlideUp .4s .6s ease backwards;
+}
+.done__name {
+  display: block; font-size: 17px; font-weight: 900;
+  color: var(--ln-g1); margin-top: 10px;
+  animation: fadeSlideUp .4s .75s ease backwards;
+}
+.done__id {
+  display: block; font-size: 12px; color: var(--ln-g2); margin-top: 3px;
+  animation: fadeSlideUp .4s .85s ease backwards;
+}
+.done__msg {
+  font-size: 13px; color: var(--ln-ink3); margin-top: 12px;
+  font-weight: 400; line-height: 1.7;
+  animation: fadeSlideUp .4s .95s ease backwards;
+}
+
+/* ── DIVIDER ── */
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--ln-line), transparent);
+  margin: 18px 0;
+}
+
+/* ── FOOTER ── */
+.footer {
+  padding: 18px 20px max(24px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--ln-line);
+  background: var(--ln-g8);
+  text-align: center; font-size: 11.5px; color: var(--ln-ink4);
+  line-height: 1.65;
+}
+.footer strong { display: block; font-size: 12.5px; color: var(--ln-ink2); margin-bottom: 2px }
+
+/* ── iOS / LINE ── */
+.btn { -webkit-tap-highlight-color: rgba(6,199,85,.15) }
+input[type="checkbox"] { -webkit-tap-highlight-color: transparent }
+input[type="text"], select { font-size: 16px }
+
+/* ── PRINT ── */
+@media print {
+  @page { size: A4; margin: 14mm }
+  html, body { background: #fff !important }
+  #confettiCanvas, .toast,
+  .prog, .hero, .status-bar, .actions, .admin, .done { display: none !important }
+  .shell { width: 100%; max-width: none; box-shadow: none }
+  .main { padding: 0 }
+  .page { display: block !important; page-break-after: always; break-after: page }
+  .page:last-child { page-break-after: auto; break-after: auto }
+  .notice, .pledge, .cbox { box-shadow: none !important; border: 1px solid #ccc !important }
+}
+
+@media (max-width: 480px) {
+  .actions-2 { grid-template-columns: 1fr }
+  .hero, .main { padding-left: 14px; padding-right: 14px }
+  .status-bar  { margin-left: 14px; margin-right: 14px }
+}
+
+/* ── UNDERSTAND BUTTON (UX改善) ── */
+.understand-btn {
+  width: 100%; min-height: 56px; padding: 14px 18px;
+  background: linear-gradient(135deg, var(--ln-g8), var(--ln-g7));
+  border: 2px solid var(--ln-g5);
+  border-radius: var(--r-lg);
+  color: var(--ln-g1);
+  font-size: 14px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  cursor: pointer;
+  transition: all .22s cubic-bezier(.34,1.56,.64,1);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  margin-top: 16px;
+  letter-spacing: .02em;
+}
+.understand-btn:hover {
+  background: linear-gradient(135deg, var(--ln-g7), var(--ln-g6));
+  border-color: var(--ln-g4);
+  box-shadow: var(--sh-green);
+  transform: translateY(-1px);
+}
+.understand-btn:active { transform: scale(.97) }
+.understand-btn.understood {
+  background: linear-gradient(135deg, var(--ln-g2), var(--ln-g3));
+  border-color: var(--ln-g2);
+  color: #fff;
+  box-shadow: var(--sh-green);
+  pointer-events: none;
+}
+.understand-btn .ubtn-icon {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: rgba(6,199,85,.15);
+  border: 2px solid var(--ln-g5);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px;
+  transition: all .22s;
+  flex-shrink: 0;
+}
+.understand-btn.understood .ubtn-icon {
+  background: rgba(255,255,255,.25);
+  border-color: rgba(255,255,255,.5);
+  animation: iconPop .35s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes iconPop {
+  from { transform: scale(0) rotate(-30deg) }
+  to   { transform: scale(1) rotate(0deg) }
+}
+.understand-btn .ubtn-text { flex: 1; text-align: left }
+.understand-btn .ubtn-arrow { font-size: 16px; transition: transform .2s }
+.understand-btn.understood .ubtn-arrow { display: none }
+
+</style>
+</head>
+<body>
+
+<canvas id="confettiCanvas" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+<div class="shell">
+
+  <!-- 進捗バー -->
+  <div class="prog" aria-hidden="true">
+    <div class="prog__bar" id="pgBar" style="width:10%"></div>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="hero" role="banner">
+    <div class="hero__content">
+      <div class="hero__tag">📋 部長通達 ｜ 毎月1日展開</div>
+      <h1 class="hero__title">
+        <small>NIPPON SPORT SCIENCE UNIVERSITY</small>
+        日本体育大学<br>学友会空手道部
+      </h1>
+      <p class="hero__sub">部員として遵守すべき行動基準と誓約事項を確認し、理解・同意の記録を提出してください。</p>
+      <div class="hero__chips">
+        <span class="chip">🥋 部長通達</span>
+        <span class="chip">PAGE <span id="pgNow">1</span> / 10</span>
+        <span class="chip">✅ 確認必須</span>
+      </div>
+    </div>
+
+    <!-- 進捗リング -->
+    <div class="prog-ring" aria-hidden="true">
+      <svg class="prog-ring__svg" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg">
+        <circle class="prog-ring__bg" cx="26" cy="26" r="21"/>
+        <circle class="prog-ring__bar" id="ringBar" cx="26" cy="26" r="21"
+                stroke-dasharray="131.95" stroke-dashoffset="118.75"/>
+      </svg>
+      <div class="prog-ring__label"><span id="ringPct">10%</span></div>
+    </div>
+  </header>
+
+  <!-- ステータスバー -->
+  <div class="status-bar" aria-live="polite">
+    <div class="status-bar__dot"></div>
+    <div>
+      <div class="status-bar__label">CURRENT STATUS</div>
+      <div class="status-bar__title" id="stTitle">1ページ目を確認中</div>
+      <div class="status-bar__text"  id="stText">各ページの確認項目にチェックを入れると、次のページへ進めます。</div>
+    </div>
+  </div>
+
+  <main class="main" id="mainContent" tabindex="-1">
+
+    <!-- ページ進捗ドット（番号付き） -->
+    <div class="pg-tracker" aria-hidden="true">
+      <div class="pg-dot active" id="dot1"><span>1</span></div>
+      <div class="pg-dot" id="dot2"><span>2</span></div>
+      <div class="pg-dot" id="dot3"><span>3</span></div>
+      <div class="pg-dot" id="dot4"><span>4</span></div>
+      <div class="pg-dot" id="dot5"><span>5</span></div>
+      <div class="pg-dot" id="dot6"><span>6</span></div>
+      <div class="pg-dot" id="dot7"><span>7</span></div>
+      <div class="pg-dot" id="dot8"><span>8</span></div>
+      <div class="pg-dot" id="dot9"><span>9</span></div>
+      <div class="pg-dot" id="dot10"><span>10</span></div>
+    </div>
+
+    <!-- ===== PAGE 01 ===== -->
+    <section class="page is-active" id="page1" data-req="check1">
+      <div class="pg-num">PAGE 01 — はじめに</div>
+      <h2 class="pg-title">重要な通知について</h2>
+      <p class="lead">日本体育大学学友会空手道部に所属する部員の皆さんへ</p>
+      <div class="notice notice--warn">
+        <strong>この通知は、全員が必ず確認する内容です。</strong><br>
+        各ページの内容を読み、理解したうえで確認欄にチェックを入れてください。確認欄にチェックが入るまで次のページには進めません。
+      </div>
+      <div class="sec">
+        <p>部員である皆さんは、同時に社会の一員であり、大学を代表する学生です。日常生活における一つの軽率な行動が、皆さん自身の将来、家族、チーム、大学、関係団体、支援者、応援してくださる方々の信頼を一瞬で失わせることがあります。</p>
+      </div>
+      <div class="notice notice--dng">
+        「知らなかった」「一度だけだった」「友人に誘われた」「その場の雰囲気だった」という説明は、社会では通用しません。
+      </div>
+      <div class="sec">
+        <p>問題行為が確認された場合、クラブとして事実確認を行い、大学への報告、活動停止、退部処分、関係機関への相談・通報を含め、必要であれば警察に報告し、厳正に対応します。</p>
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn1" onclick="markUnderstood(1)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn1_icon">○</span>
+          <span class="ubtn-text" id="ubtn1_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check1" style="display:none">
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary" id="btnNext1" type="button" onclick="goTo(2)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 02 ===== -->
+    <section class="page" id="page2" data-req="check2">
+      <div class="pg-num">PAGE 02 — 飲酒（未成年）</div>
+      <h2 class="pg-title">20歳未満飲酒について</h2>
+      <div class="sec">
+        <p><strong>20歳未満の飲酒は、法律で禁止されています。</strong></p>
+        <p>成年年齢が18歳に引き下げられていても、20歳未満の飲酒が認められたわけではありません。</p>
+      </div>
+      <div class="notice notice--warn">
+        20歳未満の部員が飲酒した場合、本人だけの問題では済みません。同席していた者、飲酒を止めなかった者、酒を勧めた者、飲酒の場を設定した者も、チーム内で責任を問います。
+      </div>
+      <div class="sec">
+        <h3>特に注意が必要な場面</h3>
+        <ul class="blist">
+          <li>合宿、遠征、試合後</li>
+          <li>食事会、歓迎会、送別会</li>
+          <li>誕生日会、友人宅</li>
+          <li>飲食店、カラオケ、旅行先</li>
+        </ul>
+        <p style="margin-top:9px">写真、動画、SNS投稿、第三者からの通報によって発覚する事例も多くあります。</p>
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn2" onclick="markUnderstood(2)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn2_icon">○</span>
+          <span class="ubtn-text" id="ubtn2_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check2" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(1,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext2" type="button" onclick="goTo(3)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 03 ===== -->
+    <section class="page" id="page3" data-req="check3">
+      <div class="pg-num">PAGE 03 — 飲酒（危険行為）</div>
+      <h2 class="pg-title">危険な飲酒行為について</h2>
+      <div class="notice notice--dng">
+        飲酒は判断力、注意力、抑制力を低下させます。一時的な盛り上がりが、傷害事件、救急搬送、交通事故、SNS炎上、大学処分、退部処分につながる危険があります。
+      </div>
+      <div class="sec">
+        <h3>禁止事項</h3>
+        <ul class="blist">
+          <li>一気飲みの要求</li>
+          <li>飲酒量の競争</li>
+          <li>飲めない者への飲酒強要</li>
+          <li>泥酔者の放置</li>
+          <li>飲酒後の自転車運転</li>
+          <li>飲酒後の暴言、暴力、迷惑行為</li>
+          <li>飲酒中の不適切な写真・動画撮影</li>
+          <li>飲酒場面のSNS投稿</li>
+        </ul>
+      </div>
+      <div class="notice notice--warn">
+        「盛り上げるため」「先輩に言われた」「場の空気だった」という理由は認めません。飲酒の強要は、相手の生命に関わる危険行為であり、上下関係を利用した場合はハラスメントとしても扱います。
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn3" onclick="markUnderstood(3)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn3_icon">○</span>
+          <span class="ubtn-text" id="ubtn3_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check3" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(2,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext3" type="button" onclick="goTo(4)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 04 ===== -->
+    <section class="page" id="page4" data-req="check4">
+      <div class="pg-num">PAGE 04 — 薬物</div>
+      <h2 class="pg-title">薬物について</h2>
+      <div class="notice notice--dng">
+        <strong>大麻、覚醒剤、麻薬、危険ドラッグ、違法成分を含む製品、正体不明の錠剤・粉末・液体・電子たばこ・グミ等には、絶対に手を出してはなりません。</strong>
+      </div>
+      <div class="sec">
+        <p>薬物は、所持、使用、譲受、譲渡、購入、販売、勧誘、運搬、保管への関与を含め、あらゆる形で重大な犯罪に発展します。</p>
+      </div>
+      <div class="notice notice--warn">
+        「海外では合法」「みんな使っている」「疲労回復に効く」「リラックスできる」「サプリのようなもの」という説明を信用してはいけません。
+      </div>
+      <div class="sec">
+        <h3>競技者にとって薬物が招く結果</h3>
+        <ul class="blist">
+          <li>逮捕・起訴</li>
+          <li>退学・退部</li>
+          <li>競技資格喪失・ドーピング違反</li>
+          <li>将来の進路断絶</li>
+          <li>家族・チーム全体への影響</li>
+        </ul>
+      </div>
+      <div class="notice notice--dng">
+        <strong>次の状況に遭遇した場合、直ちにその場を離れ、部長・監督・スタッフへ報告してください。</strong><br>
+        ・薬物らしきものを勧められた<br>
+        ・SNSで薬物購入を誘われた<br>
+        ・知人から不審物を「預かってほしい」と頼まれた<br>
+        ・クラブ、イベント、飲み会で不審な錠剤・粉末・液体を見た<br>
+        ・成分不明の商品を摂取するよう誘われた
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn4" onclick="markUnderstood(4)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn4_icon">○</span>
+          <span class="ubtn-text" id="ubtn4_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check4" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(3,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext4" type="button" onclick="goTo(5)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 05 ===== -->
+    <section class="page" id="page5" data-req="check5">
+      <div class="pg-num">PAGE 05 — 闇バイト</div>
+      <h2 class="pg-title">闇バイトについて</h2>
+      <div class="notice notice--dng">
+        <strong>SNSやインターネット上にある「高額」「即日即金」「ホワイト案件」「荷物を運ぶだけ」「口座を貸すだけ」などの募集には、絶対に応募してはなりません。</strong>
+      </div>
+      <div class="sec">
+        <p>闇バイトはバイトではありません。<strong>犯罪です。</strong></p>
+        <p>犯罪グループは、応募者を守りません。個人情報、学生証、住所、家族情報、顔写真を送った時点で脅迫材料にされる危険があります。</p>
+      </div>
+      <div class="notice notice--warn">
+        一度関与すれば、「抜けたい」と言っても脅され、強盗、詐欺、窃盗、薬物運搬などの犯罪に利用される可能性があります。
+      </div>
+      <div class="sec">
+        <h3>危険な文言の例</h3>
+        <ul class="blist">
+          <li>高額即金 / 誰でもできる</li>
+          <li>荷物を受け取るだけ / 口座を貸すだけ</li>
+          <li>携帯を契約するだけ</li>
+          <li>詳細はTelegram、Signal等で連絡</li>
+          <li>身分証を送って / 家族に言うな</li>
+          <li>一回だけでいい</li>
+        </ul>
+      </div>
+      <div class="notice notice--dng">
+        すでに応募した者、個人情報を送った者、抜け出せない者は、直ちに監督・スタッフ・家族・警察へ相談してください。隠すほど状況は悪化します。
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn5" onclick="markUnderstood(5)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn5_icon">○</span>
+          <span class="ubtn-text" id="ubtn5_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check5" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(4,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext5" type="button" onclick="goTo(6)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 06 ===== -->
+    <section class="page" id="page6" data-req="check6">
+      <div class="pg-num">PAGE 06 — 万引き・窃盗</div>
+      <h2 class="pg-title">万引き・窃盗について</h2>
+      <div class="notice notice--dng">
+        <strong>万引きは軽い行為ではありません。窃盗です。</strong>
+      </div>
+      <div class="sec">
+        <p>コンビニ、スーパー、ドラッグストア、スポーツ用品店、書店、飲食店、友人宅、大学施設、部室、ロッカー、体育館、遠征先、宿泊施設など、場所を問わず、他人の物を無断で持ち去る行為は犯罪です。</p>
+      </div>
+      <div class="notice notice--warn">
+        「少額だから」「返すつもりだった」「借りただけ」「ふざけていた」という説明は通用しません。防犯カメラ、会計記録、ICタグ、目撃情報、SNS投稿、店側の通報によって発覚します。
+      </div>
+      <div class="sec">
+        <h3>クラブ内で禁止する行為</h3>
+        <ul class="blist">
+          <li>他人の財布、現金、カード、イヤホン、ウェア、シューズ、プロテイン等を無断で使用・持ち帰る</li>
+          <li>部室や更衣室で他人の物を勝手に触る</li>
+          <li>拾得物を届け出ずに使用する</li>
+          <li>チーム備品を私物化する</li>
+          <li>遠征先・宿泊先の備品を持ち帰る</li>
+          <li>コンビニ等における不正会計・商品の不正持ち出し・万引き行為の黙認</li>
+          <li>アルバイト先において、事業者の許可なく物品・飲食物を持ち帰る</li>
+        </ul>
+      </div>
+      <div class="notice notice--dng">
+        窃盗行為が確認された場合、チーム内処分だけでは済みません。警察対応、大学処分、競技活動停止、退部を含む重大な結果を招きます。
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn6" onclick="markUnderstood(6)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn6_icon">○</span>
+          <span class="ubtn-text" id="ubtn6_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check6" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(5,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext6" type="button" onclick="goTo(7)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 07 ===== -->
+    <section class="page" id="page7" data-req="check7">
+      <div class="pg-num">PAGE 07 — SNSトラブル</div>
+      <h2 class="pg-title">SNSトラブルについて</h2>
+      <div class="notice notice--dng">
+        <strong>SNSは私的な空間ではありません。</strong><br>
+        一度投稿した内容は、削除しても保存、拡散、通報、証拠化されます。
+      </div>
+      <div class="sec">
+        <h3>禁止する投稿・行為</h3>
+        <ul class="blist">
+          <li>飲酒、喫煙、薬物、暴力、迷惑行為を連想させる投稿</li>
+          <li>他大学、対戦相手、審判、指導者、チームメイトへの誹謗中傷</li>
+          <li>差別的発言、性的発言、暴言</li>
+          <li>20歳未満飲酒や危険飲酒の写真・動画投稿</li>
+          <li>更衣室、宿泊先、部室、移動中の無断撮影</li>
+          <li>女性、交際相手、知人とのトラブルを投稿する行為</li>
+          <li>個人情報、住所、予定、遠征先、宿泊先の公開</li>
+          <li>匿名アカウントでの攻撃的投稿</li>
+          <li>クラブの内部情報、戦術、メンバー事情、怪我情報の漏えい</li>
+          <li>本人の同意なく、本人が映り込んだ写真・動画を投稿</li>
+        </ul>
+      </div>
+      <div class="notice notice--warn">
+        <strong>投稿前に次の3点を確認してください。</strong><br>
+        1. 家族に見せられる内容か<br>
+        2. 大学名・クラブ名が出ても問題ない内容か<br>
+        3. 報道・拡散されても説明できる内容か<br><br>
+        一つでも該当しない場合、投稿してはなりません。
+      </div>
+      <div class="sec">
+        <p>SNS上の発言は、本人の人格だけでなく、家族、日本体育大学学友会空手道部、日本体育大学、関係団体の信用に直結します。</p>
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn7" onclick="markUnderstood(7)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn7_icon">○</span>
+          <span class="ubtn-text" id="ubtn7_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check7" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(6,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext7" type="button" onclick="goTo(8)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 08 ===== -->
+    <section class="page" id="page8" data-req="check8">
+      <div class="pg-num">PAGE 08 — 夜の繁華街</div>
+      <h2 class="pg-title">クラブ・夜の繁華街について</h2>
+      <div class="notice notice--dng">
+        <strong>クラブ、ディスコ、バー、キャバクラ、ガールズバー、風俗店、路上客引き、SNS勧誘、マッチングアプリ経由の飲食店誘導には、十分注意してください。</strong>
+      </div>
+      <div class="sec">
+        <p>これらの場所では、飲酒、音響、暗所、混雑、異性との接触、金銭支払い、身分確認、深夜移動が重なり、判断力が低下しやすくなります。</p>
+      </div>
+      <div class="notice notice--warn">
+        <strong>想定される事故事例</strong><br>
+        ・高額請求トラブル　・泥酔による救急搬送　・暴力・傷害トラブル<br>
+        ・薬物混入・薬物勧誘　・盗難・置き引き　・性的トラブル・盗撮<br>
+        ・反社会的勢力・犯罪グループとの接触　・帰宅時の事故
+      </div>
+      <div class="sec">
+        <h3>特に注意すべき誘い文句</h3>
+        <ul class="blist">
+          <li>安い店がある / すぐ近くだけ</li>
+          <li>飲み放題で安い / 初回無料</li>
+          <li>女の子を紹介する</li>
+          <li>先輩・知人の店だから安心</li>
+          <li>今だけ割引 / 支払いは後でいい</li>
+        </ul>
+      </div>
+      <div class="notice notice--dng">
+        日本体育大学学友会空手道部の部員は、危険な場所、危険な人物、危険な誘いから距離を取ること。
+      </div>
+      <div class="cbox" style="border:0;background:transparent;padding:0">
+        <button type="button" class="understand-btn" id="ubtn8" onclick="markUnderstood(8)"
+          aria-pressed="false">
+          <span class="ubtn-icon" id="ubtn8_icon">○</span>
+          <span class="ubtn-text" id="ubtn8_text">このページの内容を理解しました</span>
+          <span class="ubtn-arrow">→</span>
+        </button>
+        <input type="checkbox" id="check8" style="display:none">
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(7,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext8" type="button" onclick="goTo(9)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 09 ===== -->
+    <section class="page" id="page9" data-req="check9,check10,check11,check12">
+      <div class="pg-num">PAGE 09 — 誓約</div>
+      <h2 class="pg-title">誓約事項の確認</h2>
+      <div class="pledge">
+        <span class="pledge__icon">📜</span>
+        <h3>重要な誓約事項</h3>
+        <p>本通知の内容を十分に理解し、これを厳守することを誓約いたします。<br><br>万一、違反した場合には、関係法令、学則および部則に基づく処分を受けることについて、異議なく承諾いたします。</p>
+      </div>
+      <div class="sec">
+        <h3>最終確認事項</h3>
+        <div class="cbox">
+          <div class="crow">
+            <input type="checkbox" id="check9">
+            <label for="check9">すべてのページの内容を理解し、部の通知に従うことを誓約します</label>
+          </div>
+          <div class="crow">
+            <input type="checkbox" id="check10">
+            <label for="check10">危険な場所に行かないことを誓約します</label>
+          </div>
+          <div class="crow">
+            <input type="checkbox" id="check11">
+            <label for="check11">怪しい誘いに乗らないことを誓約します</label>
+          </div>
+          <div class="crow">
+            <input type="checkbox" id="check12">
+            <label for="check12">問題が起きたら隠さず報告することを誓約します</label>
+          </div>
+        </div>
+      </div>
+      <div class="notice notice--warn">
+        隠蔽、虚偽報告、口裏合わせは、行為そのもの以上に重く扱われます。問題が発生した場合は、速やかに監督・スタッフへ報告してください。
+      </div>
+      <div class="actions actions-2">
+        <button class="btn btn-secondary" type="button" onclick="goTo(8,true)">← 戻る</button>
+        <button class="btn btn-primary" id="btnNext9" type="button" onclick="goTo(10)" disabled>次へ →</button>
+      </div>
+    </section>
+
+    <!-- ===== PAGE 10 フォーム ===== -->
+    <section class="page" id="page10">
+      <div class="pg-num">PAGE 10 — 閲覧確認フォーム</div>
+      <h2 class="pg-title">閲覧確認フォーム</h2>
+      <p class="lead">以下の情報を記入して送信してください。本フォームの送信により、本通知の内容を理解し、誓約したことを記録します。</p>
+      <div class="notice notice--warn">すべての項目は必須です。氏名・学籍番号・学部・学年を正確に入力してください。</div>
+
+      <form id="confirmForm" class="fgrid" novalidate>
+        <div class="field">
+          <label for="name">氏名 <span class="req">*</span></label>
+          <input type="text" id="name" placeholder="例：山田 太郎" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="studentId">学籍番号 <span class="req">*</span></label>
+          <input type="text" id="studentId" placeholder="例：24AA001" autocomplete="off" required>
+        </div>
+        <div class="field">
+          <label for="faculty">学部 <span class="req">*</span></label>
+          <select id="faculty" required>
+            <option value="">選択してください</option>
+            <option>体育学部</option>
+            <option>スポーツ文化学部</option>
+            <option>スポーツマネジメント学部</option>
+            <option>児童スポーツ教育学部</option>
+            <option>保健医療学部</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="category">学年・区分 <span class="req">*</span></label>
+          <select id="category" required>
+            <option value="">選択してください</option>
+            <option>1年生</option>
+            <option>2年生</option>
+            <option>3年生</option>
+            <option>4年生</option>
+            <option>大学院生</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <fieldset class="field" style="border:0;padding:0">
+          <legend>閲覧日 <span class="req">*</span></legend>
+          <div class="dates">
+            <select id="viewYear"  aria-label="西暦"><option value="">西暦</option></select>
+            <select id="viewMonth" aria-label="月"><option value="">月</option></select>
+            <select id="viewDay"   aria-label="日"><option value="">日</option></select>
+          </div>
+        </fieldset>
+        <div class="cbox">
+          <div class="crow">
+            <input type="checkbox" id="agree" required>
+            <label for="agree">本通知の内容を十分に理解し、これを厳守することを誓約いたします。万一、違反した場合には、関係法令、学則および部則に基づく処分を受けることについて、異議なく承諾いたします。</label>
+          </div>
+        </div>
+      </form>
+
+      <details class="admin">
+        <summary>⚙ 管理者用 URL 設定（部長のみ）</summary>
+        <div class="admin__body">
+          <div class="field">
+            <label for="epUrl">Apps Script WebアプリURL</label>
+            <input type="text" id="epUrl" placeholder="https://script.google.com/macros/s/xxxxxxxx/exec">
+          </div>
+          <button type="button" class="btn btn-ghost" onclick="saveEp()" style="min-height:44px;font-size:13px">URLを保存する</button>
+          <p style="font-size:11px;color:var(--ln-ink4)">保存後、この端末では送信先URLとして使用されます。</p>
+        </div>
+      </details>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="submitBtn" type="button" onclick="doSubmit()">✅ 閲覧確認を送信する</button>
+        <button class="btn btn-secondary" type="button" onclick="goTo(9,true)">← 戻る</button>
+      </div>
+
+      <!-- 完了メッセージ -->
+      <div class="done" id="doneMsg" role="status" aria-live="polite">
+        <div class="done__check">
+          <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path class="done__check-path" d="M9 21 L17 29 L31 13"/>
+          </svg>
+        </div>
+        <p class="done__title">閲覧確認が完了しました</p>
+        <span class="done__name" id="doneName"></span>
+        <span class="done__id"   id="doneId"></span>
+        <p class="done__msg">このページを閉じてください。ご協力ありがとうございました。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <strong>日本体育大学学友会空手道部</strong>
+    部長：藤田 将弘<br>
+    © 2026 日本体育大学学友会空手道部 — 毎月1日展開
+  </footer>
+
+</div>
+
+<script>
+/* =====================================================
+   CONFIG
+===================================================== */
+const FORM_ACTION_URL = "https://script.google.com/macros/s/AKfycbyWtK9NdurAmIv-9HWq-zfMyG7pClgBv70ZMePMhnF-LX8XuOYn6jV0CPy92GLZBhPS/exec";
+const STORAGE_KEY     = "NSSU_KARATE_GAS_URL_V2";
+const TOTAL_PAGES     = 10;
+const RING_C          = 2 * Math.PI * 21; // ≈ 131.95  (r=21)
+let   currentPage     = 1;
+
+/* =====================================================
+   URL 管理
+===================================================== */
+function getEp(){
+  return FORM_ACTION_URL.trim()
+    || new URLSearchParams(location.search).get("endpoint")
+    || localStorage.getItem(STORAGE_KEY)
+    || "";
+}
+function isValidEp(u){
+  return /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(u);
+}
+function saveEp(){
+  const u = document.getElementById("epUrl").value.trim();
+  if(!isValidEp(u)){
+    toast("正しい Apps Script WebアプリURLを入力してください。", "warn");
+    return;
+  }
+  localStorage.setItem(STORAGE_KEY, u);
+  toast("URLを保存しました。", "ok");
+}
+
+/* =====================================================
+   TOAST 通知
+===================================================== */
+let _toastTimer = null;
+function toast(msg, type = "warn"){
+  const el = document.getElementById("toast");
+  if(!el) return;
+  el.textContent = msg;
+  el.className = "toast toast--" + type;
+  requestAnimationFrame(() => {
+    el.classList.add("toast--show");
+  });
+  clearTimeout(_toastTimer);
+  _toastTimer = setTimeout(() => {
+    el.classList.remove("toast--show");
+  }, 3200);
+}
+
+/* =====================================================
+   UI ユーティリティ
+===================================================== */
+function shakeBtn(id){
+  const btn = document.getElementById(id);
+  if(!btn) return;
+  btn.classList.remove("btn--shake");
+  void btn.offsetWidth; // reflow
+  btn.classList.add("btn--shake");
+  setTimeout(() => btn.classList.remove("btn--shake"), 460);
+}
+
+function addRipple(e){
+  const btn = e.currentTarget;
+  if(btn.disabled) return;
+  const rect = btn.getBoundingClientRect();
+  const size = Math.max(rect.width, rect.height) * 1.6;
+  const x = (e.clientX - rect.left) - size / 2;
+  const y = (e.clientY - rect.top) - size / 2;
+  const r = document.createElement("span");
+  r.className = "ripple";
+  r.style.cssText = `width:${size}px;height:${size}px;left:${x}px;top:${y}px`;
+  btn.appendChild(r);
+  setTimeout(() => r.remove(), 620);
+}
+
+
+/* =====================================================
+   理解ボタン処理
+===================================================== */
+function markUnderstood(pg){
+  const btn  = document.getElementById("ubtn"+pg);
+  const chk  = document.getElementById("check"+pg);
+  const icon = document.getElementById("ubtn"+pg+"_icon");
+  const txt  = document.getElementById("ubtn"+pg+"_text");
+  if(!btn||!chk) return;
+  chk.checked = true;
+  btn.classList.add("understood");
+  btn.setAttribute("aria-pressed","true");
+  if(icon) icon.textContent = "✓";
+  if(txt)  txt.textContent  = "確認しました ✓";
+  refresh();
+  // 少し待ってから次へ自動遷移（pg10以外）
+  if(pg < 10){
+    setTimeout(()=>{
+      const nextBtn = document.getElementById("btnNext"+pg);
+      if(nextBtn && !nextBtn.disabled) nextBtn.click();
+    }, 520);
+  }
+}
+
+/* =====================================================
+   チェック判定
+===================================================== */
+function reqIds(pg){
+  const s = document.getElementById("page"+pg)?.dataset.req || "";
+  return s.split(",").map(x=>x.trim()).filter(Boolean);
+}
+function isOk(pg){
+  if(pg === TOTAL_PAGES) return true;
+  const ids = reqIds(pg);
+  return !ids.length || ids.every(id => document.getElementById(id)?.checked);
+}
+
+/* =====================================================
+   ドット & リング 更新
+===================================================== */
+function updateDots(){
+  for(let i = 1; i <= TOTAL_PAGES; i++){
+    const d = document.getElementById("dot"+i);
+    if(!d) continue;
+    d.classList.remove("active","done");
+    if(i === currentPage)    d.classList.add("active");
+    else if(i < currentPage) d.classList.add("done");
+  }
+}
+
+function updateRing(pg){
+  const pct = pg / TOTAL_PAGES;
+  const offset = RING_C * (1 - pct);
+  const ring = document.getElementById("ringBar");
+  if(ring) ring.setAttribute("stroke-dashoffset", offset.toFixed(2));
+  const label = document.getElementById("ringPct");
+  if(label) label.textContent = Math.round(pct * 100) + "%";
+}
+
+/* =====================================================
+   UI 全体更新
+===================================================== */
+function refresh(){
+  const pct = (currentPage / TOTAL_PAGES) * 100;
+  document.getElementById("pgBar").style.width  = pct + "%";
+  document.getElementById("pgNow").textContent  = currentPage;
+  document.getElementById("stTitle").textContent = currentPage + "ページ目を確認中";
+  document.getElementById("stText").textContent  = currentPage === TOTAL_PAGES
+    ? "必要事項を入力し、誓約欄に同意して送信してください。"
+    : "各ページの確認項目にチェックを入れると、次のページへ進めます。";
+
+  for(let i = 1; i < TOTAL_PAGES; i++){
+    const b = document.getElementById("btnNext"+i);
+    if(b) b.disabled = !isOk(i);
+  }
+  updateDots();
+  updateRing(currentPage);
+}
+
+/* =====================================================
+   ページ遷移（スムーズトランジション）
+===================================================== */
+function goTo(pg, skip = false){
+  if(!skip && !isOk(currentPage)){
+    toast("確認項目にチェックを入れてください", "warn");
+    shakeBtn("btnNext" + currentPage);
+    return;
+  }
+
+  const dir    = pg > currentPage ? 1 : -1; // 1=forward, -1=back
+  const leaving = document.querySelector(".page.is-active");
+  currentPage  = pg;
+  refresh();
+
+  const FADE_OUT = 160;
+  const FADE_IN  = 270;
+
+  if(leaving){
+    Object.assign(leaving.style, {
+      transition: `opacity ${FADE_OUT}ms ease, transform ${FADE_OUT}ms ease`,
+      opacity: "0",
+      transform: `translateX(${dir * -14}px)`
+    });
+
+    setTimeout(() => {
+      leaving.classList.remove("is-active");
+      leaving.removeAttribute("style");
+
+      const entering = document.getElementById("page" + pg);
+      if(entering){
+        Object.assign(entering.style, {
+          opacity: "0",
+          transform: `translateX(${dir * 14}px)`,
+          transition: "none"
+        });
+        entering.classList.add("is-active");
+
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          Object.assign(entering.style, {
+            transition: `opacity ${FADE_IN}ms cubic-bezier(.25,.46,.45,.94),
+                         transform ${FADE_IN}ms cubic-bezier(.25,.46,.45,.94)`,
+            opacity: "1",
+            transform: "translateX(0)"
+          });
+          setTimeout(() => entering.removeAttribute("style"), FADE_IN + 20);
+        }));
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      document.getElementById("mainContent")?.focus({ preventScroll: true });
+    }, FADE_OUT + 10);
+
+  } else {
+    const entering = document.getElementById("page" + pg);
+    if(entering) entering.classList.add("is-active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+}
+
+/* =====================================================
+   日付セレクト初期化
+===================================================== */
+function initDate(){
+  const yS = document.getElementById("viewYear");
+  const mS = document.getElementById("viewMonth");
+  const dS = document.getElementById("viewDay");
+  if(!yS || !mS || !dS) return;
+
+  const now = new Date(), cy = now.getFullYear();
+  for(let y = cy-1; y <= cy+3; y++){
+    const o = document.createElement("option"); o.value = y; o.textContent = y+"年"; yS.appendChild(o);
+  }
+  for(let m = 1; m <= 12; m++){
+    const o = document.createElement("option"); o.value = m; o.textContent = m+"月"; mS.appendChild(o);
+  }
+  function fillD(){
+    const y = Number(yS.value||cy), m = Number(mS.value||1), sel = dS.value;
+    const last = new Date(y,m,0).getDate();
+    dS.innerHTML = '<option value="">日</option>';
+    for(let d = 1; d <= last; d++){
+      const o = document.createElement("option"); o.value = d; o.textContent = d+"日"; dS.appendChild(o);
+    }
+    if(sel && Number(sel) <= last) dS.value = sel;
+  }
+  yS.addEventListener("change", fillD);
+  mS.addEventListener("change", fillD);
+  yS.value = cy; mS.value = now.getMonth()+1; fillD(); dS.value = now.getDate();
+}
+
+/* =====================================================
+   フォーム値収集 & バリデーション
+===================================================== */
+function vals(){
+  return {
+    name:      document.getElementById("name").value.trim(),
+    studentId: document.getElementById("studentId").value.trim(),
+    faculty:   document.getElementById("faculty").value,
+    category:  document.getElementById("category").value,
+    vy: document.getElementById("viewYear").value,
+    vm: document.getElementById("viewMonth").value,
+    vd: document.getElementById("viewDay").value,
+    agree: document.getElementById("agree").checked
+  };
+}
+function validate(v){
+  const checks = [
+    [v.name,      "氏名を入力してください。"],
+    [v.studentId, "学籍番号を入力してください。"],
+    [v.faculty,   "学部を選択してください。"],
+    [v.category,  "学年・区分を選択してください。"],
+    [v.vy,        "閲覧日の西暦を選択してください。"],
+    [v.vm,        "閲覧日の月を選択してください。"],
+    [v.vd,        "閲覧日の日を選択してください。"],
+  ];
+  for(const [val, msg] of checks) if(!val) return msg;
+  if(!v.agree) return "誓約事項に同意してください。";
+  return "";
+}
+
+/* =====================================================
+   送信処理
+===================================================== */
+async function doSubmit(){
+  const v = vals(), err = validate(v);
+  if(err){ toast(err, "warn"); return; }
+
+  const ep  = getEp();
+  const btn = document.getElementById("submitBtn");
+  btn.disabled = true;
+  btn.textContent = "送信中…";
+
+  const pad = n => String(n).padStart(2,"0");
+  const payload = {
+    submittedAt: new Date().toISOString(),
+    department:  "日本体育大学学友会空手道部",
+    noticeTitle: "部長通達・閲覧確認",
+    name:        v.name,
+    studentId:   v.studentId,
+    faculty:     v.faculty,
+    category:    v.category,
+    viewDate:    `${v.vy}-${pad(v.vm)}-${pad(v.vd)}`,
+    pledge:      "同意します",
+    userAgent:   navigator.userAgent
+  };
+
+  if(!isValidEp(ep)){
+    await new Promise(r => setTimeout(r, 900));
+    showDone(v.name, v.studentId);
+    btn.textContent = "送信済み ✓";
+    return;
+  }
+  try {
+    await fetch(ep, {
+      method: "POST", mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+    showDone(v.name, v.studentId);
+    btn.textContent = "送信済み ✓";
+  } catch(e){
+    console.error(e);
+    toast("送信エラーが発生しました。通信環境を確認し、もう一度お試しください。", "dng");
+    btn.disabled = false;
+    btn.textContent = "✅ 閲覧確認を送信する";
+  }
+}
+
+/* =====================================================
+   完了表示 & コンフェッティ
+===================================================== */
+function showDone(name, id){
+  const done = document.getElementById("doneMsg");
+  done.style.display = "block";
+  document.getElementById("doneName").textContent = name + " さん";
+  document.getElementById("doneId").textContent   = "学籍番号：" + id;
+  document.getElementById("confirmForm").reset();
+  launchConfetti();
+  window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+  // ── localStorageに保存（管理ダッシュボード連携）──
+  try {
+    const v2 = vals();
+    const pad = n => String(n).padStart(2,"0");
+    const rec = {
+      id:          Date.now(),
+      submittedAt: new Date().toISOString(),
+      name:        name,
+      studentId:   id,
+      faculty:     v2.faculty,
+      category:    v2.category,
+      viewDate:    v2.vy&&v2.vm&&v2.vd ? v2.vy+"-"+pad(v2.vm)+"-"+pad(v2.vd) : new Date().toISOString().slice(0,10),
+    };
+    const prev = JSON.parse(localStorage.getItem("NSSU_KARATE_CONFIRM_V1")||"[]");
+    prev.push(rec);
+    localStorage.setItem("NSSU_KARATE_CONFIRM_V1", JSON.stringify(prev));
+  } catch(e){ console.warn("storage save failed",e); }
+}
+
+function launchConfetti(){
+  const canvas = document.getElementById("confettiCanvas");
+  if(!canvas) return;
+  const ctx = canvas.getContext("2d");
+  canvas.width  = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const COLORS = ["#06C755","#38D473","#7DE2A4","#00A040","#C1F0D3","#ffffff","#F0FDF4"];
+  const particles = Array.from({length: 90}, () => ({
+    x: Math.random() * canvas.width,
+    y: -Math.random() * canvas.height * 0.3 - 10,
+    w: Math.random() * 9 + 4,
+    h: Math.random() * 5 + 3,
+    color: COLORS[Math.floor(Math.random() * COLORS.length)],
+    vx: (Math.random() - 0.5) * 2.5,
+    vy: Math.random() * 2.5 + 1.5,
+    rot: Math.random() * 360,
+    vr: (Math.random() - 0.5) * 7,
+    alpha: 1
+  }));
+
+  let frame = 0;
+  function draw(){
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => {
+      p.x  += p.vx;
+      p.y  += p.vy;
+      p.rot += p.vr;
+      p.vy += 0.05;
+      if(p.y > canvas.height * 0.75) p.alpha = Math.max(0, p.alpha - 0.025);
+      ctx.save();
+      ctx.globalAlpha = p.alpha;
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot * Math.PI / 180);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+    });
+    frame++;
+    if(frame < 140) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+/* =====================================================
+   初期化
+===================================================== */
+document.addEventListener("DOMContentLoaded", () => {
+  // リップルエフェクトをすべてのボタンに適用
+  document.querySelectorAll(".btn").forEach(btn => {
+    btn.addEventListener("click", addRipple);
+  });
+
+  // チェックボックス変更ハンドラ
+  document.querySelectorAll('input[type="checkbox"]')
+    .forEach(cb => cb.addEventListener("change", refresh));
+
+  // URL設定
+  const ep = document.getElementById("epUrl");
+  if(ep) ep.value = getEp();
+
+  initDate();
+  refresh();
+});
+</script>
+</body>
+</html>
